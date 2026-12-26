@@ -1,0 +1,18 @@
+## Interface: 16001
+## Title: GreenThumb
+## Notes: Remembers where you pick herbs and shows them on a radar. /herb
+## Author: fuzzylogit
+## Version: 1.10.1
+## X-License: GPL-3.0-only
+## SavedVariables: GreenThumbDB
+## AddonCompartmentFunc: GreenThumb_OnAddonCompartmentClick
+## OptionalDeps: GatherMate2
+
+Core.lua
+GatherMate.lua
+Skill.lua
+Pictures.lua
+Radar.lua
+MinimapDots.lua
+Sightings.lua
+Settings.lua
